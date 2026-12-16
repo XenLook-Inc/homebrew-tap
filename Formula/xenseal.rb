@@ -38,6 +38,7 @@ class Xenseal < Formula
     system bin/"xenseal", "keygen", "--no-passphrase", "-d", "keys"
     system bin/"xenseal", "sign", "-k", "keys/xenseal.key", "hello.txt"
     system bin/"xenseal", "verify", "-p", "keys/xenseal.pub", "hello.txt"
+    rm testpath/"hello.txt"
     (testpath/"hello.txt").write "tampered"
     shell_output("#{bin}/xenseal verify -q -p keys/xenseal.pub hello.txt", 1)
   end
