@@ -2,7 +2,6 @@
 class Xenseal < Formula
   desc "Post-quantum file signatures (RFC 10073 ML-DSA-65 + Ed25519)"
   homepage "https://github.com/XenLook-Inc/xenseal"
-  version "0.1.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
