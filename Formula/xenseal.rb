@@ -6,23 +6,23 @@ class Xenseal < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/XenLook-Inc/xenseal/releases/download/v0.1.2/xenseal-v0.1.2-aarch64-apple-darwin.tar.gz"
-      sha256 "e0e915bb62476f21afafb66c179bac0244127104a0596d3d90be60788ddb7209"
+      url "https://github.com/XenLook-Inc/xenseal/releases/download/v0.1.3/xenseal-v0.1.3-aarch64-apple-darwin.tar.gz"
+      sha256 "5b302229486ed52237853f5a3c9a11e67790ee7155130205e76ca851f6163f19"
     end
     on_intel do
-      url "https://github.com/XenLook-Inc/xenseal/releases/download/v0.1.2/xenseal-v0.1.2-x86_64-apple-darwin.tar.gz"
-      sha256 "4c4400a60938ff7749f6c8b8cc52d96354d89d417c132780be0a1aa972069390"
+      url "https://github.com/XenLook-Inc/xenseal/releases/download/v0.1.3/xenseal-v0.1.3-x86_64-apple-darwin.tar.gz"
+      sha256 "76e102cdfed3492c7ace9da9982b7fdb31871c4d5472c7f445c61d6765e38428"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/XenLook-Inc/xenseal/releases/download/v0.1.2/xenseal-v0.1.2-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "7a77d16dab96c15a1aa5a9c4827a27e1823882bda03ae6435ed6fb807dd29b89"
+      url "https://github.com/XenLook-Inc/xenseal/releases/download/v0.1.3/xenseal-v0.1.3-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "5c1e51342fd68c9aa6a5a938b721d7b223998e8f372ac7b11bb8c8aa18150cbe"
     end
     on_intel do
-      url "https://github.com/XenLook-Inc/xenseal/releases/download/v0.1.2/xenseal-v0.1.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3f7852573cc4eedc992ecf675f6b2c3441141fb06740372bc08e008b3b6665c3"
+      url "https://github.com/XenLook-Inc/xenseal/releases/download/v0.1.3/xenseal-v0.1.3-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "48f99bd5fb4e7562bedf591d8be84fe64741929f803fb493fd38529f8653745c"
     end
   end
 
